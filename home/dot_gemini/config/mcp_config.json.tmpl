@@ -7,17 +7,11 @@
     "github-mcp-server": {
       "serverUrl": "https://api.githubcopilot.com/mcp/",
       "headers": {
-      	"Authorization": "Bearer {{ $pat }}"
+          "Authorization": "Bearer {{ $pat }}"
       }
     },
     "kubesearch": {
-      "args": [
-        "{{ .chezmoi.homeDir }}/.gemini/kubesearch-mcp/dist/index.js"
-      ],
-      "command": "node",
-      "env": {
-        "GITHUB_TOKEN": "{{ $pat }}"
-      }
+      "serverUrl": "https://beta.kubesearch.dev/mcp"
     }
   }
 }
