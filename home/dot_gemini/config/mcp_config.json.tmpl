@@ -1,13 +1,21 @@
-{{ $pat := "" -}}
-{{ if lookPath "op" -}}
-{{   $pat = onepasswordRead "op://home-ops/antigravity/github-pat" | trim -}}
-{{ end -}}
+{{- $pat := "" -}}
+{{- $kguardianMcp := "" -}}
+{{- if lookPath "op" -}}
+{{-   $pat = onepasswordRead "op://home-ops/antigravity/github-pat" | trim -}}
+{{-   $kguardianMcp = onepasswordRead "op://home-ops/kguardian/mcp" | trim -}}
+{{- end -}}
 {
   "mcpServers": {
     "github-mcp-server": {
       "serverUrl": "https://api.githubcopilot.com/mcp/",
       "headers": {
-          "Authorization": "Bearer {{ $pat }}"
+        "Authorization": "Bearer {{ $pat }}"
+      }
+    },
+    "kguardian": {
+      "serverUrl": "https://kguardian-mcp.tholinka.dev/mcp/",
+      "headers": {
+        "Authorization": "Bearer {{ $kguardianMcp }}"
       }
     },
     "kubesearch": {
