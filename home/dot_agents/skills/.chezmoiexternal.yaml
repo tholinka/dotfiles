@@ -1,0 +1,7 @@
+simple-english:
+  type: archive
+  url: https://github.com/AminBlg/SimpleEnglish/archive/refs/tags/v3.0.3.tar.gz
+  exact: true
+  stripComponents: 3
+  include: ['*/skills/**']
+  refreshPeriod: 168h

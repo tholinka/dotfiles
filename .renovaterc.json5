@@ -15,5 +15,17 @@
 			],
 			datasourceTemplate: "github-releases",
 		},
+		{
+			customType: "regex",
+			description: "GitHub tag archive and release download URLs",
+			managerFilePatterns: ["/.*/"],
+			matchStrings: [
+				// Matches github.com/<owner>/<repo>/archive/(refs/tags/)?<tag>.(tar.gz|tgz|zip)
+				"https://github\\.com/(?<depName>[^/\\s]+/[^/\\s]+)/archive/(?:refs/tags/)?(?<currentValue>[^/\\s'\"]+?)\\.(?:tar\\.gz|tgz|zip)",
+				// Matches github.com/<owner>/<repo>/releases/download/<tag>/<asset>
+				"https://github\\.com/(?<depName>[^/\\s]+/[^/\\s]+)/releases/download/(?<currentValue>[^/\\s'\"]+)/",
+			],
+			datasourceTemplate: "github-releases",
+		},
 	],
 }

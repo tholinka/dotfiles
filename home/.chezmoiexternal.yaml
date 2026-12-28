@@ -1,9 +1,13 @@
 .vim/vim-plug:
-  type: git-repo
-  url: https://github.com/junegunn/vim-plug.git
+  type: archive
+  url: https://github.com/junegunn/vim-plug/archive/refs/tags/0.15.0.tar.gz
+  exact: true
+  stripComponents: 1
   refreshPeriod: 168h
 
 .zsh-config/zinit:
-  type: git-repo
-  url: https://github.com/zdharma-continuum/zinit.git
+  type: archive
+  url: https://github.com/zdharma-continuum/zinit/archive/refs/tags/v3.17.2.tar.gz
+  exact: true
+  stripComponents: 1
   refreshPeriod: 168h
