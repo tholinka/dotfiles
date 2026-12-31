@@ -5,6 +5,9 @@
 		},
 		"memini": {
 			"serverUrl": "https://mcp.tholinka.dev/mcp/memini"
+		},
+		"context7": {
+			"serverUrl": "https://mcp.tholinka.dev/mcp/context7"
 		}
 	}
 }
