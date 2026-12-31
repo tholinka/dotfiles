@@ -1,7 +1,31 @@
 {
 	"mcpServers": {
-		"toolhive": {
-			"serverUrl": "https://mcp.tholinka.dev/mcp"
+		"flux": {
+			"serverUrl": "https://mcp.tholinka.dev/mcp/flux"
+		},
+		"github": {
+			"serverUrl": "https://mcp.tholinka.dev/mcp/github"
+		},
+		"home-assistant": {
+			"serverUrl": "https://mcp.tholinka.dev/mcp/home-assistant"
+		},
+		"kguardian": {
+			"serverUrl": "https://mcp.tholinka.dev/mcp/kguardian"
+		},
+		"kubesearch": {
+			"serverUrl": "https://mcp.tholinka.dev/mcp/kubesearch"
+		},
+		"memini": {
+			"serverUrl": "https://mcp.tholinka.dev/mcp/memini"
+		},
+		"unifi": {
+			"serverUrl": "https://mcp.tholinka.dev/mcp/unifi"
+		},
+		"vlogs": {
+			"serverUrl": "https://mcp.tholinka.dev/mcp/vlogs"
+		},
+		"vmetrics": {
+			"serverUrl": "https://mcp.tholinka.dev/mcp/vmetrics"
 		}
 	}
 }
