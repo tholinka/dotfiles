@@ -1,0 +1,7 @@
+{
+	"name": "kubernetes",
+	"displayName": "Kubernetes",
+	"description": "Kubernetes and homelab MCP servers (Flux, kguardian, kubesearch, VictoriaLogs, VictoriaMetrics, UniFi) for the home-ops repository.",
+	"version": "1.0.0",
+	"disabled": false
+}

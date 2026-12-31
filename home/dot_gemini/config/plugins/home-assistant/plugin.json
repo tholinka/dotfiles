@@ -1,0 +1,7 @@
+{
+	"name": "home-assistant",
+	"displayName": "Home Assistant",
+	"description": "Home Assistant MCP integration for inspecting and managing entities, automations, dashboards, and smart home state.",
+	"version": "1.0.0",
+	"disabled": true
+}

@@ -1,0 +1,7 @@
+{
+	"mcpServers": {
+		"home-assistant": {
+			"url": "https://mcp.tholinka.dev/mcp/home-assistant"
+		}
+	}
+}

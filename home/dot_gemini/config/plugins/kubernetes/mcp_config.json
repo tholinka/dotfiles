@@ -1,0 +1,22 @@
+{
+	"mcpServers": {
+		"flux": {
+			"serverUrl": "https://mcp.tholinka.dev/mcp/flux"
+		},
+		"kguardian": {
+			"serverUrl": "https://mcp.tholinka.dev/mcp/kguardian"
+		},
+		"kubesearch": {
+			"serverUrl": "https://mcp.tholinka.dev/mcp/kubesearch"
+		},
+		"unifi": {
+			"serverUrl": "https://mcp.tholinka.dev/mcp/unifi"
+		},
+		"vlogs": {
+			"serverUrl": "https://mcp.tholinka.dev/mcp/vlogs"
+		},
+		"vmetrics": {
+			"serverUrl": "https://mcp.tholinka.dev/mcp/vmetrics"
+		}
+	}
+}
